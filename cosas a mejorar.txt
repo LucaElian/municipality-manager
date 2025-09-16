@@ -1,0 +1,6 @@
+- Modificar usuarios (su rol o algun dato que quizas ingresamos erroneamente)
+- Visualizar tickets creados con su información.
+-  Poder añadir capacitaciones a gusto
+- Exportar información de usuarios a excel (con filtros incluidos)
+- Que existan 2 admins por sector y q solo puedan modificar a los usuarios de ese sector, ademas ver los reportes de su respectivo sector 
+- Que dependiendo de la problematica o de el sector desaparezcan algunas opciones de el ticket (alta de usuarios q tiene q ver con infraestructura)
